@@ -1,0 +1,25 @@
+{
+  "control_size": 3007,
+  "treatment_size": 2993,
+  "primary_metric": "trial_to_paid_conversion",
+  "conversion": {
+    "rate_control": 0.6126,
+    "rate_treatment": 0.6488,
+    "absolute_lift": 0.0363,
+    "relative_lift": 0.0592,
+    "ci_95": [
+      0.0119,
+      0.0607
+    ],
+    "z_statistic": 2.911,
+    "p_value": 0.0036,
+    "significant_at_95": true
+  },
+  "secondary_revenue_per_subscriber": {
+    "control_mean": 138.89,
+    "treatment_mean": 142.42,
+    "welch_t": 1.2,
+    "p_value": 0.23015,
+    "significant_at_95": false
+  }
+}

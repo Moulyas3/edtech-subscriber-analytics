@@ -1,0 +1,60 @@
+{
+  "rows_used": 23838,
+  "subscribers": 2623,
+  "churn_base_rate": 0.074,
+  "test_subscribers": 656,
+  "logistic_roc_auc": 0.715,
+  "gradient_roc_auc": 0.702,
+  "logistic_avg_precision": 0.155,
+  "gradient_avg_precision": 0.146,
+  "top_drivers": [
+    {
+      "feature": "acquisition channel Paid Social",
+      "coefficient": 0.37
+    },
+    {
+      "feature": "acquisition channel Referral",
+      "coefficient": -0.351
+    },
+    {
+      "feature": "days active",
+      "coefficient": -0.24
+    },
+    {
+      "feature": "acquisition channel Organic Search",
+      "coefficient": -0.208
+    },
+    {
+      "feature": "lessons completed",
+      "coefficient": -0.201
+    },
+    {
+      "feature": "minutes watched",
+      "coefficient": -0.185
+    },
+    {
+      "feature": "delta minutes watched",
+      "coefficient": -0.174
+    },
+    {
+      "feature": "is first month",
+      "coefficient": 0.146
+    },
+    {
+      "feature": "prev days active",
+      "coefficient": -0.142
+    },
+    {
+      "feature": "trial group 14-day",
+      "coefficient": -0.124
+    },
+    {
+      "feature": "delta days active",
+      "coefficient": -0.112
+    },
+    {
+      "feature": "tenure month",
+      "coefficient": -0.1
+    }
+  ]
+}

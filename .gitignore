@@ -1,0 +1,19 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Generated SQLite database (rebuild with: python -m src.build_database)
+data/analytics.db
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
